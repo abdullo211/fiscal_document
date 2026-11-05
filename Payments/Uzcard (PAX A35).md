@@ -28,6 +28,7 @@ Operation for create paymen via UzCard PinPad
 | ----- | ---- | ----------------- |
 | data.message | string | Bank slip text/Текст банковского слипа |
 | data.ppt_id | string | RRN reference/RRN операции |
+| data.card_number | string | Card Number/Номер карты |
 
 **Success example**
 **Code** : `200 OK`
@@ -50,7 +51,8 @@ Resp Code: 000\n
 RRN: 010965628751\n
 PIN: \n
 TVR: , TSI: \n",
-        "ppt_id": "010965628751"
+        "ppt_id": "010965628751",
+        "card_number": "6262********5674"
     },
     "error": null,
     "is_success": true
