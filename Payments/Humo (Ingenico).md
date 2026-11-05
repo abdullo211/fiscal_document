@@ -28,6 +28,7 @@ Operation for create paymen via Humo PinPad
 | ----- | ---- | ----------------- |
 | data.message | string | Bank slip text/Текст банковского слипа |
 | data.ppt_id | string | RRN reference/RRN операции |
+| data.card_number | string | Card Number/Номер карты |
 
 **Success example**
 **Code** : `200 OK`
@@ -58,7 +59,8 @@ RRN:408005356147 \n
 14:07:01\n
 Univ. EMV POS 1.0.0/(MP) /675\n
 ====================================\n",
-	"ppt_id": "408005356147"
+	"ppt_id": "408005356147",
+    "card_number": "9860********7856"
     },
     "error": null,
     "is_success": true
