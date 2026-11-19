@@ -37,7 +37,8 @@ Operation for create order / Продажа, аванс, кредит
    "comission_info":{
               "inn":"inn comision",
               "pinfl":"pinfl comision"
-   }
+              },
+   *"receipt_id":[Recipe QR identifier (max. 32 characters, optional)]
    }
 ],
 *"uuid":[your uuid number], 
@@ -107,6 +108,7 @@ Operation for create order / Продажа, аванс, кредит
 | package_code       | string         | Yes      | Package_code/ Код ед.измерений / упаковки (tasnif.soliq.uz)                    | "1520627"                                   |
 | owner_type         | integer        | Yes      | Product origin / Код происхождения: `0` — bought and sold (куплено и продано), `1` — own production (собственное производство), `2` — service provider (поставщик услуг) | 1                                           |
 | comission_info     | object         | No       | Sign commission check TIN, PINFL/Признак комиссионный чек ИНН, ПИНФЛ           | {"inn":"123456789","pinfl":"12345678912345"} |
+| receipt_id         | string         | No       | QR Recipe identifier (max. 32 characters, optional)/QR Идентификатор рецепта (не более 32 символов, опционально) | 38649317-623441 |
 | uuid               | string         | No       | Your UUID / Ваш UUID                                                           | abc123                                      |
 | time               | string         | Yes      | Time in format yyyy-MM-dd HH:mm:ss/Дата и время в формате yyyy-MM-dd HH:mm:ss  | 2021-09-08 22:54:59                         |
 | cashier            | string         | Yes      | Cashier name/Имя кассира                                                       | Админ                                       |
@@ -169,7 +171,8 @@ Operation for create order / Продажа, аванс, кредит
       "comission_info": {
         "inn": "123456789",
         "pinfl": "12345678912345"
-      }
+      }.
+      "receipt_id":"38649317-623441"
     }
   ],
   "uuid": "123",
@@ -336,9 +339,9 @@ Operations for refuse order / Возврат
    "owner_type":[owner_type],
    "comission_info":{
               "inn":"inn/pinfl comision"
-   }
-  
-   }
+   },
+   *"receipt_id":[Recipe QR identifier (max. 32 characters, optional)]
+  }
 ],
 *"uuid":[your uuid number],
 "qr_code":[link to web],
@@ -414,7 +417,8 @@ Operations for refuse order / Возврат
       "comission_info": {
         "inn": "123456789",
         "pinfl": "12345678912345"
-      }
+      },
+      "receipt_id":"38649317-623441"
     }
   ],
   "uuid": "123",
