@@ -35,11 +35,11 @@ Operation for create order / Продажа, аванс, кредит
    "package_code":[package_code string],
    "owner_type":[owner_type],
    "comission_info":{
-              "inn":"inn comision",
-              "pinfl":"pinfl comision"
-              },
-   *"receipt_id":[Recipe QR identifier (max. 32 characters, optional)]
-   }
+       "inn":"inn comision",
+       "pinfl":"pinfl comision",
+       *"receipt_id":[Recipe QR identifier (max. 32 characters, optional)]
+    },
+  }
 ],
 *"uuid":[your uuid number], 
 "time":[time_in_format yyyy-MM-dd HH:mm:ss],
@@ -170,9 +170,9 @@ Operation for create order / Продажа, аванс, кредит
       "owner_type": 1,
       "comission_info": {
         "inn": "123456789",
-        "pinfl": "12345678912345"
-      }.
-      "receipt_id":"38649317-623441"
+        "pinfl": "12345678912345",
+        "receipt_id":"41688406-616937-[MAC0332013]"
+      }
     }
   ],
   "uuid": "123",
